@@ -1,0 +1,4 @@
+Automated script instructions:
+1. Fetch chart data from API/page.
+2. Parse dates and revenue values into JSON format.
+3. Push to GitHub repo and submit permalink.
